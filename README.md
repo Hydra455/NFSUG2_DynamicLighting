@@ -60,7 +60,5 @@ The main goal of this mod is to bring a similar lighting experience to the Most 
 - Configurable lighting and shadow parameters through the INI file.
 - No permanent modifications to the original game executable.
 
-**Current development status:** v0.14a. Shadow stability and complete daytime removal of baked emissive lighting are still being refined.
-
-> [!CAUTION]
-> Under Development
+> [!INFO]
+> Under heavy development, you can test the pre-release too if you want
