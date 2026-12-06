@@ -60,5 +60,5 @@ The main goal of this mod is to bring a similar lighting experience to the Most 
 - Configurable lighting and shadow parameters through the INI file.
 - No permanent modifications to the original game executable.
 
-> [!INFO]
+> [!TIP]
 > Under heavy development, you can test the pre-release too if you want
